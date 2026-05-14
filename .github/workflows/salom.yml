@@ -1,0 +1,10 @@
+name: hello world
+
+on:
+  push:
+
+jobs:
+  say:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello, GitHub Actions!"
